@@ -1,0 +1,18 @@
+<form method="POST" action="cible.php">
+    <select name="Liste_Choix" size="3">
+     <option value="Option_1">Option_1</option>
+     <option value="Option_2">Option_2</option>
+     <option value="Option_3">Option_3</option>
+    </select>
+
+    <textarea name="Zone_Texte" cols="30" rows="5">
+        Texte par defaut
+    </textarea>
+
+    <input type="checkbox" name="Case_Cocher[]" value="Case_1"> Case 1<br>
+    <input type="checkbox" name="Case_Cocher[]" value="Case_2"> Case 2<br>
+    <input type="checkbox" name="Case_Cocher[]" value="Case_3"> Case 3<br>
+
+    <input type="reset" name="Annulation" value="Annuler">
+    <input type="submit" name="Soumission" value="Soumettre">
+</form>
